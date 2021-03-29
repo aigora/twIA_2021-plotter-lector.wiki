@@ -1,6 +1,3 @@
-# [SENSORES Y ACTUADORES]
-#### Descripción del proyecto
-#### Lista de requisitos funcionales
 #### Datos de entrada
 ![error al cargar la imagen](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Tarea31-3-21/Decisio%CC%81n%20sensores-Page-2.png)
 
@@ -61,5 +58,3 @@ void loop(){
   delay(1000);
 }
 ```
-#### Datos de salida
-
