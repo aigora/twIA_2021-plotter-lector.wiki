@@ -80,8 +80,6 @@ Requisitos:
 
        -Formas geométricas como la circunferencia, el cuadrado o el triangulo rectángulo.
 
-       -Sistema de capas o lienzos superpuestas.
-
        -Selección de pixeles de un mismo color.
 
        -Historial. Grabar los cambios por si se produce un error.
