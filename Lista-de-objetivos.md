@@ -1,74 +1,47 @@
 # [Lista de objetivos]  
 [//]: # "Esta linea es un comentario, añadid la lista abajo con guiones"
-
-- **Codificador de notas musicales:**
-
-Objetivos:
-1. El reconocimiento de las notas musicales programadas en Visual Studio: 
+#### Objetivos codificador musical:
+######  El reconocimiento de las notas musicales programadas en Visual Studio: 
+- Abre un archivo de texto.
  
--Abre un archivo de texto.
+- Lee y extrae las notas y duraciones de la canción.
  
--Lee y extrae las notas y duraciones de la canción.
+- Transforma en un sistema que pueda dibujar la impresora.
+
+######  La reproducción de las notas musicales, programado en Arduino:
+- Lea los datos de plotter.
  
--Transforma en un sistema que pueda dibujar la impresora.
+- Toque las notas correspondientes en un zumbador.
 
-2. La reproducción de las notas musicales, programado en Arduino:
- 
--Lea los datos de plotter.
- 
--Toque las notas correspondientes en un zumbador.
-
-3.  **Texto codificado** 
-- Abre un archivo de texto
--Extrae el texto del archivo 
-- Codifica el texto a binario
-
-4.**Texto descodificado**
-- Lee datos
-- Ordena datos
-- Descodifica datos
-- Escribe datos de salida en archivo de texto
-
-**Conversor.morse-palabras/palabras-morse** 
-
+#### Conversor palabras
 
 Programa (en terminal) que convierte de morse a palabras y viceversa.
 
-Requisitos:
-1. Función que parsee señales del teclado en puntos, rayas y espacios. 
-2. Función que convierta el parseo en palabras utilizando la gramática del morse y viceversa.
-3. Función que recoja por teclado un texto.
-4. Función que reproduzca las palabras traducidas a morse en morse, con el beep del sistema.
+###### Requisitos Morse:
+- Función que parsee señales del teclado en puntos, rayas y espacios. 
+- Función que convierta el parseo en palabras utilizando la gramática del morse y viceversa.
+- Función que recoja por teclado un texto.
+- Función que reproduzca las palabras traducidas a morse en morse, con un "beep" .
+###### Requisitos Binario:
+- Recibe un texto en lenguaje natural y lo abre.  
+- Transforma el texto a binario.  
+- Lo envía al plotter. 
+- Puede realizarse a la inversa.  
 
+#### App de dibujo y procesamiento de la imagen usando Processing  
 
-**App de dibujo y procesamiento de la imagen usando Processing**
+###### Processing: 
+- Crear imagen. Pintar los distintos pixeles. 
+- Manejar tamaños de lienzo y sus propiedades.
+- Transformar a imagen: Interpreta el código lo transforma en una imagen pintando los pixeles oportunos.
+- Envía la imagen a la Arduino para pintarla  
+#### Arduino
+###### Control:
+- Manejo de los ejes para alcanzar la posición deseada
+- Capacidad de pintar el contorno deseado, dibujar mensajes que recibe en binario, morse o otros sistemas.
+###### Lector:
+- Control de los sensores IR
+- Extraer un mensaje previamente codificado de un papel
+- Envío de este mensaje a Visual.
 
-1Menú: 
-
-  1. Crear imagen. Pintar los distintos pixeles. 
-
-  2. Transformar a imagen: Interpreta el código lo transforma en una imagen pintando los pixeles oportunos.
-
-         -Morse. 
-
-         -Sistema musical
-
- 3. Procesamiento de los datos del lector:
-
-          Interpreta el patrón gráfico y los transforma en:
-
-           -Morse. 
-
-           -Sistema musical. 
-
-           -Imagen. 
-
-          Exportar y guardar los datos o la imagen.
-
-2Opciones del lienzo:
-
-       -Tamaño de la matriz.
-
-       -Color de fondo(opcional).
-
-
+ 
