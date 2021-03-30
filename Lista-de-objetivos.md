@@ -24,7 +24,7 @@ Objetivos:
 3.  Texto codificado 
 - Abre un archivo de texto
 -Extrae el texto del archivo 
-- Codifica el texto
+- Codifica el texto a binario
 4.Texto desconfiado
 - Lee datos
 - Ordena datos
