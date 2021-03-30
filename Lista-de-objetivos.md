@@ -42,8 +42,8 @@ Requisitos:
 4. Función que reproduzca las palabras traducidas a morse en morse, con el beep del sistema.
 
 **App de dibujo y procesamiento de la imagen usando Processing**
-1Menú: -Crear imagen. Pintar los distintos pixeles.
-       -Transformar a imagen: 
+1Menú: * Crear imagen. Pintar los distintos pixeles.
+       *Transformar a imagen: 
          Interpreta el código lo transforma en una imagen pintando los pixeles oportunos.
            -Morse. 
            -Sistema musical
