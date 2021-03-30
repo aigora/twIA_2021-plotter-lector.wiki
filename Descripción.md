@@ -6,7 +6,7 @@ Se pretende realizar un "plotter-lector", una impresora diseñada e impresa en 3
   
 Para asentar las bases, se debe preparar un código que controle el lector, de manera que sea capaz de mover el papel, leer los datos y digitalizarlos. Por otro lado, debe de haber un código que controle el plotter, de manera que mueva los motores y pinte datos recibidos. 
   
-El siguiente punto en el que nos debemos centrar es el resultado formado según los tipos de datos: si recibe una función matemática por ejemplo, que la impresora la dibuje. También puede recibir notas musicales(ej: do3,si1) y que el plotter-lector las toque. 
+El siguiente punto en el que nos debemos centrar es el resultado formado según los tipos de datos:puede recibir notas musicales(ej: do3,si1) y que el plotter-lector las toque. 
 En adición, podemos decodificar el texto, recibiendo del lector datos y devolviéndolos al español. En relación, se pretende crear un conversor que sea capaz de convertir palabras a código morse y viceversa.  
   
 Apartando de un lado el texto, se pretende además crear una app de dibujo mediante Processing, cuya finalidad es que la impresora dibuje el pixel art creado o se forme y guarde una imagen. 
