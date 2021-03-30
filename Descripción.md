@@ -15,8 +15,9 @@ Apartando de un lado el texto, se pretende además crear una app de dibujo media
 Respecto al diseño, hecho en Fusion 360, está compuesto por un eje horizontal, un rodillo que mueve el papel y otro que sube y baja el boli:  
   
 ![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Tarea31-3-21/Plotter-Lector%20Dise%C3%B1o3D.jpg)
-
-
+  
+Diagrama para el plotter:  
+![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Tarea31-3-21/FlowTotal.png)
 
 
 
