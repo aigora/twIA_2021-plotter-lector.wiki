@@ -74,12 +74,4 @@ Requisitos:
 
        -Color de fondo(opcional).
 
-3Funcionalidades menos importantes y opcionales de la opción "Crear imagen".
 
-       -Unir dos puntos mediante una recta.
-
-       -Formas geométricas como la circunferencia, el cuadrado o el triangulo rectángulo.
-
-       -Selección de pixeles de un mismo color.
-
-       -Historial. Grabar los cambios por si se produce un error.
