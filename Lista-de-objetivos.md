@@ -2,7 +2,25 @@
 [//]: # "Esta linea es un comentario, añadid la lista abajo con guiones"
 
 -
--
+
+
+- **Codificador de notas musicales:**
+
+Requisitos:
+1. El reconocimiento de las notas musicales programadas en Visual Studio: 
+ 
+-Abre un archivo de texto.
+ 
+-Lee y extrae las notas y duraciones de la canción.
+ 
+-Transforma en un sistema que pueda dibujar la impresora.
+
+2. La reproducción de las notas musicales, programado en Arduino:
+ 
+-Lea los datos de plotter.
+ 
+-Toque las notas correspondientes en un zumbador.
+
 
 Conversor.morse-palabras/palabras-morse 
 
