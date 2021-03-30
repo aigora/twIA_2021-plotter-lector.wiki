@@ -21,15 +21,17 @@ Objetivos:
  
 -Toque las notas correspondientes en un zumbador.
 
-3.  Texto codificado 
+3.  **Texto codificado** 
 - Abre un archivo de texto
 -Extrae el texto del archivo 
 - Codifica el texto a binario
-4.Texto desconfiado
+
+4.**Texto descodificado**
 - Lee datos
 - Ordena datos
 - Descodifica datos
 - Escribe datos de salida en archivo de texto
+
 **Conversor.morse-palabras/palabras-morse** 
 
 
