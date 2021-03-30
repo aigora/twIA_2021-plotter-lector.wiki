@@ -6,7 +6,7 @@
 
 - **Codificador de notas musicales:**
 
-Requisitos:
+Objetivos:
 1. El reconocimiento de las notas musicales programadas en Visual Studio: 
  
 -Abre un archivo de texto.
