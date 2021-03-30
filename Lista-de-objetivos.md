@@ -43,25 +43,45 @@ Requisitos:
 3. Función que recoja por teclado un texto.
 4. Función que reproduzca las palabras traducidas a morse en morse, con el beep del sistema.
 
+
 **App de dibujo y procesamiento de la imagen usando Processing**
+
 1Menú: 
->  Crear imagen. Pintar los distintos pixeles.
->  Transformar a imagen: 
-         > > Interpreta el código lo transforma en una imagen pintando los pixeles oportunos.
-           -Morse. 
-           -Sistema musical
-       -Procesamiento de los datos del lector:
+
+  1. Crear imagen. Pintar los distintos pixeles. 
+
+  2. Transformar a imagen: Interpreta el código lo transforma en una imagen pintando los pixeles oportunos.
+
+         -Morse. 
+
+         -Sistema musical
+
+ 3. Procesamiento de los datos del lector:
+
           Interpreta el patrón gráfico y los transforma en:
+
            -Morse. 
+
            -Sistema musical. 
+
            -Imagen. 
+
           Exportar y guardar los datos o la imagen.
+
 2Opciones del lienzo:
+
        -Tamaño de la matriz.
+
        -Color de fondo(opcional).
+
 3Funcionalidades menos importantes y opcionales de la opción "Crear imagen".
-       Unir dos puntos mediante una recta.
-       Formas geométricas como la circunferencia, el cuadrado o el triangulo rectángulo.
-       Sistema de capas o lienzos superpuestas.
-       Selección de pixeles de un mismo color.
-       Historial. Grabar los cambios por si se produce un error.
+
+       -Unir dos puntos mediante una recta.
+
+       -Formas geométricas como la circunferencia, el cuadrado o el triangulo rectángulo.
+
+       -Sistema de capas o lienzos superpuestas.
+
+       -Selección de pixeles de un mismo color.
+
+       -Historial. Grabar los cambios por si se produce un error.
