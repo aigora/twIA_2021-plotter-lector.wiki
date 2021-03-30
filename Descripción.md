@@ -2,7 +2,7 @@
 [//]: # "Aquí haced el apartado A de moodle. Para dar formato leer:
 https://github.com/aigora/punto_inicio/wiki/ANEXO:-C%C3%B3mo-dar-formato-al-texto-del-archivo-README.md.-Markdown"
 
-Se pretende realizar un "plotter-lector", una impresora diseñada e impresa en 3D que funcione mediante diversos sensores y programas creados en Arduino Visual Studio y Processing. El principal objetivo es que sea capaz de codificar y decodificar diferentes tipos de información, y cumpla una función según el formato de los datos.
+Se pretende realizar un "plotter-lector", una impresora diseñada e impresa en 3D que funcione mediante diversos sensores y programas creados en Arduino, Visual Studio y Processing. El principal objetivo es que sea capaz de codificar y decodificar diferentes tipos de información, y cumpla una función según el formato de los datos.
  
 Para asentar las bases, se debe preparar un código que controle el lector, de manera que sea capaz de mover el papel, leer los datos y digitalizarlos. Por otro lado, debe de haber un código que controle el plotter, de manera que mueva los motores y pinte datos recibidos. 
 
