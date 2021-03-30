@@ -22,7 +22,7 @@ Objetivos:
 -Toque las notas correspondientes en un zumbador.
 
 
-Conversor.morse-palabras/palabras-morse 
+**Conversor.morse-palabras/palabras-morse** 
 
 
 Programa (en terminal) que convierte de morse a palabras y viceversa.
