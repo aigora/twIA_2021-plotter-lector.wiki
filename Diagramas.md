@@ -1,6 +1,7 @@
 Diagrama conversor de código morse a texto y viceversa:
 ![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/Inform%20(1).png)
 Dentro de los "case" se utilizará el siguiente desarrollo;
+
 -Para el case 1  
 printf("Escribe un texto u oracion que quieras traducir a codigo morse:\n");
     gets_s(cadena);
