@@ -23,6 +23,12 @@ gets_s(cadena);
 while (opcion != 5)
 
 
-Diagramam de reproductor de notas musicales
+Diagrama de reproductor de notas musicales
 
-![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/Diagrama3.png)
+![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/Diagrama3.png)  
+Diagrama control del plotter:  
+![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/plotter.png)  
+Diagrama control lector:  
+![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/Lector.png)  
+Diagrama Imagen a órdenes de la impresora:  
+![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/ImagenAImpresora.png)
