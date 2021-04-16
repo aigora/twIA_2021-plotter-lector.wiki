@@ -32,3 +32,5 @@ Diagrama control lector:
 ![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/Lector.png)  
 Diagrama Imagen a órdenes de la impresora:  
 ![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/ImagenAImpresora.png)
+Diagrama Processing:
+![](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Im%C3%A1genes/Diagramas/Processing%20diagrama.png)
