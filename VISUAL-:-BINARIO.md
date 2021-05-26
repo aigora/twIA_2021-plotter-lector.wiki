@@ -1,1 +1,1 @@
-##https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Pdf/binario.docx
+https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Pdf/binario.docx
