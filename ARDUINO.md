@@ -1,1 +1,2 @@
-[Información lector](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Pdf/lector.pdf)
+[Información lector](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Pdf/lector.pdf). 
+[Información plotter](https://github.com/aigora/twIA_2021-plotter-lector/blob/master/Pdf/plotter%20(1).pdf)
